@@ -1,0 +1,14 @@
+html{background: #000;color: #eee; font-family: 'Times New Roman', Times, serif;}
+.body{background: #000; }
+.body .inner{max-width: 1540px; padding: 0 20px ; margin: 0 auto;}
+
+
+#main .inner {
+    margin: 0 auto;
+    align-items: center; 
+}
+#main .inner h1 span{font-size: 4rem; font-weight: 100;}
+#main .inner h1{font-size: 6rem; text-align: center;text-transform: uppercase;}
+#main  h2 {display: block; max-width:  1920px;}
+#main  h2  img{width: 100%; object-fit: cover;}
+#footer{margin: 0 auto; text-align: center;}
