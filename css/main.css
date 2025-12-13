@@ -14,7 +14,7 @@ text-align: center; }
 .procreate p{font-size: 3rem; text-transform: uppercase; text-align: center; }
 .procreate p::before{content: ""; display: block;margin: 0 auto; background: url(../img/imgi_15_Procreate_icon\ 1.png) no-repeat center / cover; width: 3rem; height: 3rem;    margin-bottom: 25px;}
 .procreate ul {display: flex;  justify-content: space-between; margin-top: 50px;}
-.procreate ul li{list-style: none; width: 200px; height: 200px;border-radius: 10px; overflow: hidden;}
+.procreate ul li{list-style: none; width: 200px; height: 200px;border-radius: 10px; overflow: hidden; transition: all 0.5s;}
 
 .procreate ul:first-of-type li:first-of-type{background: #C3D2E5;}
 .procreate ul:first-of-type li:nth-of-type(2){background: #000;}
@@ -36,9 +36,9 @@ text-align: center; }
 .procreate ul:nth-of-type(3) li:nth-of-type(2){background: #C58A3A;}
 .procreate ul:nth-of-type(3) li:nth-of-type(3){background: #8DA1A7;}
 .procreate ul:nth-of-type(3) li:nth-of-type(4){background: #FF88B5;}
-.procreate ul:nth-of-type(3) li:nth-of-type(5){background: #fff;}
+.procreate ul:nth-of-type(3) li:nth-of-type(5){background: #f00;}
 .procreate ul:nth-of-type(3) li:nth-of-type(6){background: #152204;}
-.procreate ul:nth-of-type(3) li:nth-of-type(7){background: #007690;}
+.procreate ul:nth-of-type(3) li:nth-of-type(7){background: #383838;}
 
 .procreate ul:nth-of-type(4) li:first-of-type{background: #D6D6D6;}
 .procreate ul:nth-of-type(4) li:nth-of-type(2){background: #C7B4D0;}
@@ -53,11 +53,11 @@ text-align: center; }
 .procreate ul:nth-of-type(5) li:nth-of-type(3){background: #f00;}
 .procreate ul:nth-of-type(5) li:nth-of-type(4){background: #C7BACC;}
 .procreate ul:nth-of-type(5) li:nth-of-type(5){background: #5F4520;}
-.procreate ul:nth-of-type(5) li:nth-of-type(6){background: #252525;}
+.procreate ul:nth-of-type(5) li:nth-of-type(6){background: #dffdff;}
 .procreate ul:nth-of-type(5) li:nth-of-type(7){background: #163B16;}
 
 
-
+.procreate ul li:hover{transform: scale(1.4); z-index: 30;}
 
 
 
@@ -98,9 +98,9 @@ text-align: center; }
 .photoshop p::before{content: ""; display: block;margin: 0 auto; background: url(../img/PS\ 1.png) no-repeat center / cover; width: 3rem; height: 3rem; margin-bottom: 25px;}
 .photoshop ul li:nth-child(1){ background: url(../img/photoshop\ \(1\).png) no-repeat center / contain;}
 .photoshop ul li:nth-child(2){ background: url(../img/photoshop\ \(4\).png) no-repeat center / contain;}
-.photoshop ul li:nth-child(3){ background: url(../img/photoshop\ \(5\).png) no-repeat center / contain;}
+.photoshop ul li:nth-child(3){ background: url(../img/photoshop\ \(7\).png) no-repeat center / contain;}
 .photoshop ul li:nth-child(4){ background: url(../img/photoshop\ \(6\).png) no-repeat center / contain;}
-.photoshop ul li:nth-child(5){ background: url(../img/photoshop\ \(7\).png) no-repeat center / contain;}
+.photoshop ul li:nth-child(5){ background: url(../img/photoshop\ \(5\).png) no-repeat center / contain;}
 
 
 .illustrator p::before{content: ""; display: block;margin: 0 auto; background: url(../img/AI\ 1.png) no-repeat center / cover; width: 3rem; height: 3rem; margin-bottom: 25px;}
